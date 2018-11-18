@@ -1,4 +1,4 @@
-Welcome to the RG110-3d-tetris wiki!
+
 18.11.2018
 Ubačen je kostur i podesena matrica prostora igranja,iscrtan je jedan od oblika.
 Kamera je podesena za trenutne potrebe.
