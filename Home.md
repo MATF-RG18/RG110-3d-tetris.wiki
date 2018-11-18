@@ -1,10 +1,10 @@
 
 18.11.2018
-Ubačen je kostur i podesena matrica prostora igranja,iscrtan je jedan od oblika.
-Kamera je podesena za trenutne potrebe.
+Ubačen je kostur i podešena matrica prostora igranja,iscrtan je jedan od oblika.
+Kamera je podešena za trenutne potrebe.
 
 Sledeće nedelje biće uradjene funkcije koje crtaju sve oblike , kod će biti drugačije organizovan ,
-će pretrpeti svaki deo koda za koji bude uočeno da je neadekvatan.
+promene će pretrpeti svaki deo koda za koji bude uočeno da je neadekvatan.
 
 Printscreen za 18.11.2018  
 
